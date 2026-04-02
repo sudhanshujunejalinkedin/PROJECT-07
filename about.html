@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Nexus — Our story, mission, and the team behind the product." />
+  <title>Nexus — About</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       HEADER / NAVIGATION  (identical across pages)
+  ════════════════════════════════════════ -->
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+
+      <a href="index.html" class="logo" aria-label="Nexus home">
+        <span>Nexus</span>
+        <div class="logo-dot" aria-hidden="true"></div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleNav(this)">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+
+  <!-- ════════════════════════════════════════
+       PAGE HERO
+  ════════════════════════════════════════ -->
+  <main>
+    <div class="hero" style="min-height:52vh; padding-top:9rem; padding-bottom:3rem;">
+      <div class="hero-badge" role="note">
+        <div class="hero-badge-dot" aria-hidden="true"></div>
+        Our story
+      </div>
+      <h1 class="hero-heading" style="font-size:clamp(2.2rem,5vw,4rem);">
+        We're on a mission to<br/><em>redefine the web</em>
+      </h1>
+      <p class="hero-sub">
+        Founded in 2019, Nexus started as a small experiment
+        and grew into a platform trusted by thousands of teams worldwide.
+      </p>
+    </div>
+
+
+    <!-- ════════════════════════════════════════
+         ABOUT — STORY + IMAGE
+    ════════════════════════════════════════ -->
+    <div class="about-wrap">
+      <section class="about-section" aria-label="Our story">
+
+        <!-- Placeholder image column -->
+        <div class="about-image-wrap" aria-hidden="true">
+          <div class="about-image-placeholder">
+            <span class="img-icon">🏢</span>
+            <span>Company Photo</span>
+          </div>
+        </div>
+
+        <!-- Text column -->
+        <div class="about-content">
+          <span class="section-tag">Who we are</span>
+
+          <h2 class="section-title">
+            Crafted by builders,<br/>for builders
+          </h2>
+
+          <p style="color:var(--gray-light);line-height:1.85;">
+            Nexus was born from frustration — too many tools, too much
+            context-switching, and never enough time. We set out to build
+            the platform we wished existed: one that gets out of your way
+            and lets you create.
+          </p>
+
+          <p style="color:var(--gray);line-height:1.85;">
+            Today our team of 42 spans four continents. We're designers,
+            engineers, and former founders united by a simple belief:
+            <strong style="color:var(--white-dim);">great software should
+            feel effortless</strong>. Every feature ships with that standard
+            in mind.
+          </p>
+
+          <!-- Stats -->
+          <div class="about-stat-row" role="list" aria-label="Company statistics">
+            <div class="about-stat" role="listitem">
+              <strong>12k+</strong>
+              <span>Teams served</span>
+            </div>
+            <div class="about-stat" role="listitem">
+              <strong>99.9%</strong>
+              <span>Uptime SLA</span>
+            </div>
+            <div class="about-stat" role="listitem">
+              <strong>42</strong>
+              <span>Team members</span>
+            </div>
+          </div>
+
+          <!-- Core values grid -->
+          <div class="values-grid" role="list" aria-label="Our values">
+            <div class="value-item" role="listitem">
+              <span class="value-item-icon" aria-hidden="true">✦</span>
+              Radical transparency
+            </div>
+            <div class="value-item" role="listitem">
+              <span class="value-item-icon" aria-hidden="true">✦</span>
+              Ship with pride
+            </div>
+            <div class="value-item" role="listitem">
+              <span class="value-item-icon" aria-hidden="true">✦</span>
+              Customer obsession
+            </div>
+            <div class="value-item" role="listitem">
+              <span class="value-item-icon" aria-hidden="true">✦</span>
+              Move fast, stay kind
+            </div>
+          </div>
+
+          <!-- CTA -->
+          <div>
+            <a href="contact.html" class="btn btn-primary" style="margin-top:0.5rem;">
+              Work with us
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+      </section>
+
+
+      <!-- ════════════════════════════════════════
+           TEAM SECTION
+      ════════════════════════════════════════ -->
+      <section class="team-section" aria-labelledby="team-heading">
+
+        <div style="text-align:center; margin-bottom:1rem;">
+          <span class="section-tag">The team</span>
+          <h2 class="section-title" id="team-heading">Meet the people<br/>behind Nexus</h2>
+        </div>
+
+        <div class="team-grid" role="list">
+
+          <article class="team-card" role="listitem">
+            <div class="team-avatar" aria-hidden="true">👩‍💻</div>
+            <p class="team-name">Aria Chen</p>
+            <p class="team-role">Co-founder &amp; CEO</p>
+          </article>
+
+          <article class="team-card" role="listitem">
+            <div class="team-avatar" aria-hidden="true">👨‍🎨</div>
+            <p class="team-name">Marcus Webb</p>
+            <p class="team-role">Head of Design</p>
+          </article>
+
+          <article class="team-card" role="listitem">
+            <div class="team-avatar" aria-hidden="true">👩‍🔬</div>
+            <p class="team-name">Priya Nair</p>
+            <p class="team-role">Lead Engineer</p>
+          </article>
+
+          <article class="team-card" role="listitem">
+            <div class="team-avatar" aria-hidden="true">👨‍💼</div>
+            <p class="team-name">James Okafor</p>
+            <p class="team-role">Head of Growth</p>
+          </article>
+
+        </div><!-- /.team-grid -->
+
+      </section>
+
+    </div><!-- /.about-wrap -->
+
+  </main>
+
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="year"></span> Nexus Inc. All rights reserved.
+      </p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <script>
+    function toggleNav(btn) {
+      const menu   = document.getElementById('nav-menu');
+      const isOpen = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen);
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

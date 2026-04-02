@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexus — Where bold ideas take shape. Build exceptional digital experiences." />
+  <title>Nexus — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       HEADER / NAVIGATION
+  ════════════════════════════════════════ -->
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="Nexus home">
+        <span>Nexus</span>
+        <div class="logo-dot" aria-hidden="true"></div>
+      </a>
+
+      <!-- Hamburger toggle (mobile) -->
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleNav(this)">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Nav links -->
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="index.html"   class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+
+  <!-- ════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════ -->
+  <main>
+    <section class="hero" aria-label="Hero">
+
+      <!-- Badge pill -->
+      <div class="hero-badge" role="note">
+        <div class="hero-badge-dot" aria-hidden="true"></div>
+        Now live — v2.0 is here
+      </div>
+
+      <!-- Main heading -->
+      <h1 class="hero-heading">
+        Build something<br/>
+        <em>truly remarkable</em>
+      </h1>
+
+      <!-- Sub-copy -->
+      <p class="hero-sub">
+        Nexus gives teams the tools to design, build, and ship
+        world-class digital products — faster than ever before.
+      </p>
+
+      <!-- CTA buttons -->
+      <div class="hero-cta">
+        <a href="contact.html" class="btn btn-primary">
+          Get started free
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href="about.html" class="btn btn-ghost">
+          Learn about us
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- ════════════════════════════════════════
+         FEATURES SECTION
+    ════════════════════════════════════════ -->
+    <div class="features-wrap">
+      <section class="section" aria-labelledby="features-heading">
+
+        <!-- Section header -->
+        <div class="features-header">
+          <span class="section-tag">What we offer</span>
+          <h2 class="section-title" id="features-heading">
+            Everything you need,<br/>nothing you don't
+          </h2>
+          <p class="section-desc">
+            Purpose-built features that work together seamlessly,
+            so you can focus on what actually matters.
+          </p>
+        </div>
+
+        <!-- Feature cards grid -->
+        <div class="features-grid" role="list">
+
+          <!-- Card 1 -->
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3 class="feature-title">Blazing Performance</h3>
+            <p class="feature-desc">
+              Optimised from the ground up. Sub-second load times,
+              smooth 60 fps interactions, and a lighthouse score
+              that makes you proud.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">🎨</div>
+            <h3 class="feature-title">Pixel-Perfect Design</h3>
+            <p class="feature-desc">
+              Every pixel placed with intention. Our design system
+              ensures visual consistency across every component
+              and every screen size.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">🔒</div>
+            <h3 class="feature-title">Enterprise Security</h3>
+            <p class="feature-desc">
+              SOC 2 Type II certified. End-to-end encryption,
+              granular access controls, and audit logs that keep
+              your data safe.
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">🔗</div>
+            <h3 class="feature-title">Seamless Integrations</h3>
+            <p class="feature-desc">
+              Connect with 200+ tools you already use. Slack,
+              GitHub, Figma, Notion — your workflow, amplified.
+            </p>
+          </article>
+
+        </div><!-- /.features-grid -->
+
+      </section>
+    </div><!-- /.features-wrap -->
+
+  </main>
+
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <p class="footer-copy">
+        &copy; <span id="year"></span> Nexus Inc. All rights reserved.
+      </p>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+
+    </div>
+  </footer>
+
+
+  <!-- ════════════════════════════════════════
+       INLINE SCRIPTS  (no external JS needed)
+       — mobile nav toggle
+       — dynamic copyright year
+  ════════════════════════════════════════ -->
+  <script>
+    /* Mobile nav toggle */
+    function toggleNav(btn) {
+      const menu    = document.getElementById('nav-menu');
+      const isOpen  = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen);
+    }
+
+    /* Auto-update copyright year */
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
